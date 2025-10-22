@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    font-family: Noto Sans;
+    background-color: #0e1520;
+}
+
+h1, h2, h3{
+    color: aliceblue;
+}
+
+p{
+    color: #788598;
+}

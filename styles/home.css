@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+
+}
+
+header{
+    height: 4em;
+    padding: 0, 4em, 0, 4em;
+    justify-content: center;
+}
+
+.navbar{
+    margin: 2em;
+    display: flex;
+    align-content: space-between;
+    
+}
+
+.nav{
+   
+    justify-content: center;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.logo{
+    width: 8em;
+    display: flex;
+    align-items: center;
+    align-content: space-between;
+}
+
+.botones{
+    
+    
+}
+
+button{
+    border: none;
+}
+
+.boton1{
+    background-color: #102b46;
+    padding: 0.5em;
+    font-weight: bold;
+    border-radius: 5px;
+    display: inline;
+    color: #1173da;
+}
+.boton2{
+    background-color: #788598;
+    padding: 0.5em;
+     font-weight: bold;
+    border-radius: 5px;
+    display: inline;
+    color: white;
+}
+
+
+.logo img, h3{
+    display: inline;
+
+}
+
+.logo img{
+    height: 3em;
+    width: 3em;
+}
+
+.nav li{
+    display: inline;
+}
+
+.parte1{
+    background-image: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.2),
+        rgba(0, 0, 0, 0.2)
+    ) url(https://th.bing.com/th/id/R.5ef375ba7143103d55ffc5f13e55c1d2?rik=83g8ZHJO1Z4s5A&riu=http%3a%2f%2fstatic1.squarespace.com%2fstatic%2f5d63bbaa56075e0001bc61fe%2f5d67be742d18f000012bb8af%2f5dd7b5f10ab5465cb2182aae%2f1574419698427%2fteam_1.jpg%3fformat%3d1500w&ehk=BG7KIHkmHiEGIe80iWRi3HGh2oM%2biOLt3DQ0gUl%2bTao%3d&risl=&pid=ImgRaw&r=0);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
